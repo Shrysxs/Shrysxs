@@ -2,9 +2,7 @@
 
 Full-stack and smart contract developer building on Solana, Monad and Algorand, mostly with TypeScript, Next.js and Solidity.
 
-- Technical co-founder at Nox Market, a GPU compute trading marketplace on Solana
-- Freelancing since 2025
-- Open to remote roles
+- Open to roles
 
 Portfolio: [shrysxs.vercel.app](https://shrysxs.vercel.app)
 
